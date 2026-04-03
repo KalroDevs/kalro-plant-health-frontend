@@ -2,9 +2,9 @@ import React, { useState, useEffect, useCallback } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import axios from 'axios';
 
-// API Configuration
-const API_BASE_URL = 'http://localhost:8000/api';
-const MEDIA_BASE_URL = 'http://localhost:8000';
+// API Configuration 
+const API_BASE_URL = 'https://planthealth.kalro.org/api';
+const MEDIA_BASE_URL = 'https://planthealth.kalro.org';
 
 const api = axios.create({
   baseURL: API_BASE_URL,

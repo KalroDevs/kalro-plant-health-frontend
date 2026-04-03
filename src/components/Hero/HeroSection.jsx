@@ -4,7 +4,7 @@ import Select from 'react-select';
 import axios from 'axios';
 
 // API Configuration
-const API_BASE_URL = 'http://localhost:8000/api';
+const API_BASE_URL = 'https://planthealth.kalro.org/api';
 
 // Configure axios
 const api = axios.create({
@@ -501,7 +501,7 @@ const HeroSection = () => {
       {/* Fetch and display stats */}
       <script dangerouslySetInnerHTML={{
         __html: `
-          fetch('http://localhost:8000/api/statistics/')
+          fetch('https://planthealth.kalro.org/api/statistics/')
             .then(res => res.json())
             .then(data => {
               document.getElementById('total-pests').textContent = data.total_pests || '0';
